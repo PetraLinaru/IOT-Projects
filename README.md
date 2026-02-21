@@ -1,6 +1,6 @@
-# IoT — Master Data Science, Year 2
+# IoT — Master Data Science
 
-Repository of IoT course assignments: protocol simulation (HTTP/MQTT, Modbus/CoAP), intrusion detection for MQTT, and federated learning for remaining useful life prediction.
+Repository of IoT projects: protocol simulation (HTTP/MQTT, Modbus/CoAP), intrusion detection for MQTT, and federated learning for remaining useful life prediction.
 
 ---
 
